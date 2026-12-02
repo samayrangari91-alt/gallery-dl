@@ -1,0 +1,9 @@
+# Example list for LOAD LINKS (.TXT) - one chapter link per line.
+# Lines starting with # are ignored. Order does not matter.
+https://example.com/series/chapter-1
+https://example.com/series/chapter-2
+https://example.com/series/chapter-3
+
+# You can also write the number first if the links have no numbers in them:
+# 1 https://example.com/read/ab12
+# 2 https://example.com/read/cd34
